@@ -24,7 +24,7 @@ controls?.addEventListener("click",e=>{
   $(".counter b").textContent="0"+(selected+1);
   $(".counter").classList.toggle("second", selected===1);
 });
-const modal=$("dialog"), video=$("video"), figure=$("figure"), shots=$$(".shot");
+const modal=$("video")?.closest("dialog"), video=$("video"), figure=$("figure"), shots=$$(".shot");
 let current=0;
 function show(index){
   current=(index+shots.length)%shots.length;
