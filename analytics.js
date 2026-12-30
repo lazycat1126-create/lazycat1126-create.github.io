@@ -7,6 +7,8 @@
   const canonical = new URL(document.querySelector('link[rel="canonical"]').href);
   const live = location.origin === 'https://lazycatinteractive.com' && canonical.origin === location.origin;
   const eligible = !canonical.pathname.includes('/embers-of-war/');
+  const language = document.documentElement.lang;
+  const group = canonical.pathname.includes('/small-world-big-grudges/') ? 'jianghu' : 'studio';
   const notice = document.querySelector('#consent');
   const panel = document.querySelector('#privacy');
   const status = panel.querySelector('[role="status"]');
@@ -32,7 +34,7 @@
   }
   function gtag() { window.dataLayer.push(arguments); }
   function track(name, attributes = {}) {
-    if (enabled) gtag('event', name, attributes);
+    if (enabled) gtag('event', name, {site_language:language,content_group:group,...attributes});
   }
   function start() {
     if (!live || !eligible || enabled || window[disable] === true) return;
@@ -52,11 +54,11 @@
     gtag('consent','update',{analytics_storage:'granted'});
     gtag('js',new Date());
     gtag('config',id,{
-      page_location:canonical.href, page_referrer:ref, site_language:document.documentElement.lang,
-      content_group:canonical.pathname.includes('/small-world-big-grudges/') ? 'jianghu' : 'studio',
+      page_location:canonical.href, page_referrer:ref, send_page_view:false,
       allow_google_signals:false, allow_ad_personalization_signals:false,
       cookie_expires:lifetime, cookie_update:false, cookie_flags:'SameSite=Lax;Secure'
     });
+    track('page_view',{page_location:canonical.href,page_referrer:ref});
     const script = document.createElement('script');
     script.async = true;
     script.referrerPolicy = 'origin';
