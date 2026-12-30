@@ -44,6 +44,11 @@
       const v = query.get(k);
       if (v && /^[a-z0-9_-]{1,64}$/i.test(v)) canonical.searchParams.set(k,v);
     }
+    // A container can read the browser URL independently of the config command.
+    if (location.search !== canonical.search) {
+      try { history.replaceState(history.state,'',location.pathname+canonical.search+location.hash); }
+      catch { enabled=false; status.textContent=status.dataset.error; return; }
+    }
     let ref = '';
     try {
       const base = new URL(document.referrer);
@@ -53,12 +58,14 @@
     gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
     gtag('consent','update',{analytics_storage:'granted'});
     gtag('js',new Date());
+    // Use only the tag's automatic page view. Explicit parameters on interactions
+    // ensure that language is available even if the tag ignores global defaults.
+    gtag('set',{site_language:language,content_group:group,page_location:canonical.href,page_referrer:ref});
     gtag('config',id,{
-      page_location:canonical.href, page_referrer:ref, send_page_view:false,
+      page_location:canonical.href, page_referrer:ref,
       allow_google_signals:false, allow_ad_personalization_signals:false,
       cookie_expires:lifetime, cookie_update:false, cookie_flags:'SameSite=Lax;Secure'
     });
-    track('page_view',{page_location:canonical.href,page_referrer:ref});
     const script = document.createElement('script');
     script.async = true;
     script.referrerPolicy = 'origin';
