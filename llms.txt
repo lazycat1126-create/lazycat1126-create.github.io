@@ -12,8 +12,8 @@
 - Developer & Publisher: Lazycat Interactive (Taiwan)
 - Genre: Single-player wuxia sandbox RPG (單機武俠沙盒 RPG / 单机武侠沙盒 RPG / 一人用武侠サンドボックス RPG)
 - Platform: Windows PC (Steam)
-- Steam App ID (Full Game): 5899560 — Coming soon (no announced release date)
-- Steam App ID (Demo): 5987340 — Not yet available (separate from full game; planned to cover Qingcen and Qiyue)
+- Steam App ID (Full Game): 5899560 — Tentatively scheduled for Q1 2027 (January–March). No exact release date is confirmed.
+- Steam App ID (Demo): 5987340 — Planned for late January 2027. Not yet available. The demo is planned to cover Qingcen and Qiyue.
 - Supported Languages: Interface and text dialogue in Traditional Chinese, Simplified Chinese, English, and Japanese. Background music and combat SFX included; no character voice acting.
 - Core Gameplay:
   - Lead a party of wandering martial artists across six cities to trade goods, escort caravans, recruit companions, and open trading branches.
@@ -31,6 +31,7 @@
 - [Steam Store Page (App 5899560)](https://store.steampowered.com/app/5899560/): Official full game store page for wishlisting
 - [Steam Pinned Official 4-Language FAQ](https://steamcommunity.com/app/5899560/discussions/0/743821458049065665/): Maintained official answers on release status, demo scope, combat, and languages
 - [YouTube Gameplay Trailer](https://www.youtube.com/watch?v=2w1jPqjMp9s): Full gameplay showcase
+- [日本語吹き替え版PV（X）](https://x.com/lazycatinteract/status/2137340951781839121): Japanese dubbing is for this promotional video. The game uses text dialogue.
 - [YouTube Trailer — We'll Meet Again](https://www.youtube.com/watch?v=agvdTg43XAQ): Gameplay & story teaser
 
 ## Studio & Channels
