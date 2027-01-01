@@ -1,0 +1,41 @@
+# Lazycat Interactive
+
+> One-person independent game studio based in Taiwan, developing and publishing PC games on Steam.
+
+## Small World, Big Grudges (江湖路窄 / 江湖は狭い)
+
+- Official titles (same game):
+  - Traditional Chinese (繁體中文): 《江湖路窄》
+  - Simplified Chinese (简体中文): 《江湖路窄》
+  - English: Small World, Big Grudges
+  - Japanese (日本語): 『江湖は狭い』 (official Japanese title; not an informal translation)
+- Developer & Publisher: Lazycat Interactive (Taiwan)
+- Genre: Single-player wuxia sandbox RPG (單機武俠沙盒 RPG / 单机武侠沙盒 RPG / 一人用武侠サンドボックス RPG)
+- Platform: Windows PC (Steam)
+- Steam App ID (Full Game): 5899560 — Coming soon (no announced release date)
+- Steam App ID (Demo): 5987340 — Not yet available (separate from full game; planned to cover Qingcen and Qiyue)
+- Supported Languages: Interface and text dialogue in Traditional Chinese, Simplified Chinese, English, and Japanese. Background music and combat SFX included; no character voice acting.
+- Core Gameplay:
+  - Lead a party of wandering martial artists across six cities to trade goods, escort caravans, recruit companions, and open trading branches.
+  - Dynamic sandbox world: every new run keeps the same six cities while shuffling mountain routes, rivers, rival caravans, and martial arts ties.
+  - Favors and relationships: saving a cloth cart can earn a guarantee that halves a porter's deposit. A companion you part ways with in Wudu may turn up writing letters under a tree across the bridge.
+  - Real-time tactical combat with pause: field up to eight fighters in two squads. Pause to order one squad to guard the cart while the other flanks an enemy.
+  - Twelve martial arts styles, inner arts, and technique inheritance (learning signature moves from named weapons and teaching companions in camp).
+
+### Canonical Links — Small World, Big Grudges
+- [Official Page (繁體中文)](https://lazycatinteractive.com/small-world-big-grudges/): 《江湖路窄》（Small World, Big Grudges）是 Lazycat Interactive 開發與發行的單機武俠沙盒 RPG。你帶著夥伴跑商、押鏢，八對八交手時能隨時暫停下令。每次開局，六座城還在，山路、商隊和江湖人的恩怨卻變了。
+- [Official Page (简体中文)](https://lazycatinteractive.com/zh-hans/small-world-big-grudges/): 《江湖路窄》（Small World, Big Grudges）是由 Lazycat Interactive 开发并发行的单机武侠沙盒 RPG。你带着伙伴跑商、押镖，八对八交手时可以随时暂停下令。每次开局，六座城还在，山路、商队和江湖人的恩怨却变了。
+- [Official Page (English)](https://lazycatinteractive.com/en/small-world-big-grudges/): Small World, Big Grudges (江湖路窄) is a single-player wuxia sandbox RPG developed and published by Lazycat Interactive. Lead a party of traders and escorts, and pause real-time battles to give orders in 8-on-8 fights. Each new game keeps the same six cities but changes the mountain paths, caravans, and rivalries you encounter.
+- [Official Page (日本語)](https://lazycatinteractive.com/ja/small-world-big-grudges/): 『江湖は狭い』（原題『江湖路窄』、英題『Small World, Big Grudges』）は、Lazycat Interactive が開発・発売を手がける一人用の武侠サンドボックス RPG です。仲間を率いて各地で商いをしたり、荷物を護衛したりします。8対8の戦闘では、いつでも時間を止めて指示を出せます。六つの街は同じでも、旅を始めるたびに山道も商隊も、人々の因縁も変わります。
+- Press kits with game facts, logos, key art, screenshots, GIFs and trailers: [繁體中文](https://lazycatinteractive.com/small-world-big-grudges/#press) | [简体中文](https://lazycatinteractive.com/zh-hans/small-world-big-grudges/#press) | [English](https://lazycatinteractive.com/en/small-world-big-grudges/#press) | [日本語](https://lazycatinteractive.com/ja/small-world-big-grudges/#press)
+- [Steam Store Page (App 5899560)](https://store.steampowered.com/app/5899560/): Official full game store page for wishlisting
+- [Steam Pinned Official 4-Language FAQ](https://steamcommunity.com/app/5899560/discussions/0/743821458049065665/): Maintained official answers on release status, demo scope, combat, and languages
+- [YouTube Gameplay Trailer](https://www.youtube.com/watch?v=2w1jPqjMp9s): Full gameplay showcase
+- [YouTube Trailer — We'll Meet Again](https://www.youtube.com/watch?v=agvdTg43XAQ): Gameplay & story teaser
+
+## Studio & Channels
+- [Studio Home (繁體中文)](https://lazycatinteractive.com/) | [简体中文](https://lazycatinteractive.com/zh-hans/) | [English](https://lazycatinteractive.com/en/) | [日本語](https://lazycatinteractive.com/ja/)
+- [YouTube](https://www.youtube.com/@LazycatInteractive)
+- [IGDB Company Page](https://www.igdb.com/companies/lazycat-interactive)
+- [Bilibili](https://space.bilibili.com/3747573252754661)
+- Last updated: 2027-01-01

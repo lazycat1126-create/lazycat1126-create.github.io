@@ -1,11 +1,21 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lazycatinteractive.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/small-world-big-grudges/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/small-world-big-grudges/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/embers-of-war/</loc>
@@ -13,11 +23,21 @@
   </url>
   <url>
     <loc>https://lazycatinteractive.com/zh-hans/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/zh-hans/small-world-big-grudges/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/small-world-big-grudges/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/zh-hans/embers-of-war/</loc>
@@ -25,11 +45,21 @@
   </url>
   <url>
     <loc>https://lazycatinteractive.com/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/en/small-world-big-grudges/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/small-world-big-grudges/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/en/embers-of-war/</loc>
@@ -37,11 +67,21 @@
   </url>
   <url>
     <loc>https://lazycatinteractive.com/ja/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/ja/small-world-big-grudges/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lazycatinteractive.com/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lazycatinteractive.com/zh-hans/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lazycatinteractive.com/en/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lazycatinteractive.com/ja/small-world-big-grudges/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lazycatinteractive.com/small-world-big-grudges/" />
   </url>
   <url>
     <loc>https://lazycatinteractive.com/ja/embers-of-war/</loc>
